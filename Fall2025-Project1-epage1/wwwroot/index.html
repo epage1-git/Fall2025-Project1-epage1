@@ -1,10 +1,71 @@
 ﻿<!DOCTYPE html>
 <html>
 <head>
-    <meta charset="utf-8" />
-    <title></title>
+    <style>
+        body{
+            background-color: crimson;
+            text-align: center;
+            font-family: 'Bookman Old Style';
+            color: white;
+        }
+        #Title{
+            font-size: 55px;
+        }
+        #Rating{
+            font-size: 20px;
+        }
+        #CoverArt {
+            border-radius: 5%;
+            width: 329px;
+            height: 500px;
+        }
+        #Summary {
+            max-width: 600px;
+            width: 90%;
+            margin: 20px auto;
+            padding: 10px;
+        }
+        #Actors {
+            max-width: 400px;
+            width: 90%;
+            margin: 20px auto;
+            padding: 10px;
+        }
+    </style>
 </head>
-<body>
 
+<body>
+    <div>
+
+<h1 id = "Title">Cowboy Bebop</h1>
+
+<img id = "CoverArt" src = "images/bebop.jpg" alt = "Poster for Cowboy Bebop">
+
+<h5 id = "Rating"> Rating from IMDB - 8.9/10 </h5>
+
+<div>
+<iframe id = "Trailer" width="640" height="360" src="https://www.youtube.com/embed/OhNwckCLzis" 
+ title="Cowboy Bebop (Original Series) - Official Funimation Trailer" frameborder="0" 
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+ referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+<a id = "Link" href = "https://www.imdb.com/title/tt0213338/">Link to the show's IMDB page</a>
+
+<p id="Summary">Reviewers say 'Cowboy Bebop' is acclaimed for its genre-blending narrative,
+memorable characters, and high-quality animation. The show's unique fusion of space western,
+film noir, and action elements creates an immersive experience.
+Characters like Spike Spiegel and Faye Valentine are celebrated for their depth.
+Yoko Kanno's jazz-inspired soundtrack enhances the emotional and action scenes,
+while the episodic structure maintains consistent viewer engagement.</p>
+
+<ul id="Actors">
+    <li>Steve Blum</li>
+    <li>Wendee Lee</li>
+    <li>Beau Billingslea</li>
+    <li>Melissa Fahn</li>
+</ul>
+
+</div>
 </body>
 </html>
